@@ -1,0 +1,83 @@
+.trusted-logo {
+    height: 22px;
+
+    @include media-breakpoint-up(lg) {
+        height: 32px;
+    }
+}
+
+.hero-text-limit {
+    @include media-breakpoint-up(lg) {
+        max-width: 400px;
+    }
+}
+
+.hero {
+    height: 85svh;
+    margin-top: -1px;
+    @include clip-path-diagonal;
+
+    h1 {
+        font-size: 2rem;
+
+        @include media-breakpoint-up(md) {
+            font-size: 2.25rem;
+        }
+
+        @include media-breakpoint-up(lg) {
+            font-size: 4rem;
+        }
+    }
+
+    .lead {
+        color: $text-color-light-blue;
+        margin-bottom: 2rem;
+    }
+
+    .cta-wrapper {
+        margin-bottom: 2rem;
+
+        @include media-breakpoint-up(lg) {
+            margin-bottom: 4rem;
+        }
+    }
+
+    .btn svg {
+        transition: transform 0.3s ease;
+    }
+
+    .btn:hover svg {
+        transform: rotate(90deg);
+    }
+}
+
+.hero-card-wrapper {
+    @include media-breakpoint-down(lg) {
+        width: 420px;
+        flex-shrink: 0;
+        transform: scale(0.65);
+        transform-origin: top center;
+        margin-bottom: calc(420px * -0.35);
+    }
+}
+
+.hero-card {
+    max-width: 420px;
+}
+
+.credit-card {
+    position: relative;
+    background-color: $purple-color;
+    overflow: hidden;
+
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-image: url('../../assets/card-map.png');
+        background-size: cover;
+        background-position: center;
+        opacity: 0.2;
+        pointer-events: none;
+    }
+}

@@ -1,0 +1,13 @@
+#awards {
+    @include clip-path-diagonal;
+
+    .card {
+        cursor: pointer;
+        @include hover-scale(1.04, 0.35s);
+
+        &:hover {
+            border-color: var(--award-card-hover-border, #{$blue-color});
+            box-shadow: var(--bs-box-shadow) !important;
+        }
+    }
+}

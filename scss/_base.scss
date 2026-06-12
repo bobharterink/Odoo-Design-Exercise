@@ -1,0 +1,27 @@
+body {
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+:root {
+    --bs-box-shadow:    0 2px 12px rgba(0, 0, 0, 0.06);
+    --bs-box-shadow-sm: 0 1px 6px rgba(0, 0, 0, 0.05);
+    --color-body: #{$body-color};
+    --color-brand: #{$text-color-primary};
+}
+
+.card {
+    --bs-card-border-color: rgba(0, 0, 0, 0.07);
+}
+
+.card > .list-group {
+    border-top: none;
+}
+
+.text-muted {
+    --bs-secondary-color: #{$text-color-secondary};
+    color: $text-color-secondary !important;
+}
+
+.bg-secondary-light {
+    background-color: $background-color-secondary;
+}

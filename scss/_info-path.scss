@@ -1,0 +1,121 @@
+.feature-text {
+    @include media-breakpoint-up(lg) {
+        max-width: 400px;
+    }
+}
+
+.badge-label {
+    background-color: $yellow-color;
+    color: $white;
+}
+
+.badge-features {
+    background-color: $green-color;
+    color: $white;
+}
+
+.features-text {
+    color: $text-color-primary;
+}
+
+.features-text-brand {
+    color: $green-color;
+}
+
+.text-brand {
+    color: $text-color-primary;
+}
+
+.progress-brand {
+    background-color: $yellow-color;
+}
+
+.check-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: $green-color;
+    color: $white;
+    font-size: 0.7rem;
+    flex-shrink: 0;
+}
+
+.section-dark {
+    background-color: $purple-color;
+    border-radius: 0 3rem 0 3rem;
+}
+
+.tech-card-wrapper {
+    margin: 0 auto;
+
+    @include media-breakpoint-down(lg) {
+        width: 620px;
+        margin-left: calc(50% - 310px);
+        transform: scale(0.65);
+        transform-origin: top center;
+        margin-bottom: calc(460px * -0.35);
+    }
+}
+
+.container-start {
+    width: 100%;
+    padding-left: var(--bs-gutter-x, 0.75rem);
+    padding-right: var(--bs-gutter-x, 0.75rem);
+
+    @include media-breakpoint-up(lg) {
+        padding-left: max(var(--bs-gutter-x, 0.75rem), calc((100vw - #{map-get($container-max-widths, 'lg')}) / 2 + var(--bs-gutter-x, 0.75rem)));
+    }
+
+    @include media-breakpoint-up(xl) {
+        padding-left: max(var(--bs-gutter-x, 0.75rem), calc((100vw - #{map-get($container-max-widths, 'xl')}) / 2 + var(--bs-gutter-x, 0.75rem)));
+    }
+}
+
+.dotted {
+    text-decoration: underline dotted;
+    text-decoration-style: dashed;
+    text-underline-offset: 5px;
+
+    .dotted-arrow {
+        display: inline-block;
+        transition: transform 0.2s ease;
+    }
+
+    &:hover .dotted-arrow {
+        transform: translateX(4px);
+    }
+}
+
+.underline {
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 7px;
+    transition: text-underline-offset 0.2s ease;
+
+    &:hover {
+        text-underline-offset: 10px;
+    }
+}
+
+.link-icon {
+    @include icon-hover($green-color);
+}
+
+.eye-icon {
+    @include icon-hover($blue-color);
+}
+
+.heart-icon {
+    fill: transparent;
+    cursor: pointer;
+    transition: fill 0.2s ease, color 0.2s ease, transform 0.2s ease;
+
+    &:hover {
+        fill: $red-color !important;
+        color: $red-color !important;
+        transform: scale(1.2);
+    }
+}

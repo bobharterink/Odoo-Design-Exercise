@@ -1,0 +1,36 @@
+.btn-light,
+.btn-outline-secondary,
+.btn-outline-odoo-gray {
+    --bs-btn-color: var(--color-body);
+    --bs-btn-hover-color: var(--color-body);
+    --bs-btn-hover-bg: $border-color-light;
+    --bs-btn-active-color: var(--color-body);
+    --bs-btn-disabled-color: var(--color-body);
+    @include hover-scale;
+}
+
+.btn-primary {
+    @include hover-scale;
+}
+
+.btn-arrow {
+    svg {
+        display: inline-block;
+        transition: transform 0.2s ease;
+    }
+
+    &:hover svg {
+        transform: translateX(4px);
+    }
+}
+
+.btn-learn-more {
+    --bs-btn-color: var(--color-brand);
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: transparent;
+    --bs-btn-hover-color: var(--color-brand);
+    --bs-btn-hover-bg: transparent;
+    --bs-btn-hover-border-color: var(--color-brand);
+    --bs-btn-active-color: var(--color-brand);
+    --bs-btn-active-border-color: var(--color-brand);
+}

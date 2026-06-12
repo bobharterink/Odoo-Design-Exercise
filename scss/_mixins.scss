@@ -1,0 +1,22 @@
+@mixin hover-scale($scale: 1.04, $duration: 0.2s) {
+    transition: transform $duration ease, box-shadow $duration ease;
+    &:hover { transform: scale($scale); }
+}
+
+@mixin clip-path-diagonal($mobile-bottom: 95%, $desktop-bottom: 88%) {
+    clip-path: polygon(0 0, 100% 0, 100% #{$mobile-bottom}, 0 100%);
+
+    @include media-breakpoint-up(lg) {
+        clip-path: polygon(0 0, 100% 0, 100% #{$desktop-bottom}, 0 100%);
+    }
+}
+
+@mixin icon-hover($color) {
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease;
+
+    &:hover {
+        color: $color;
+        transform: scale(1.2);
+    }
+}

@@ -1,0 +1,48 @@
+.navbar[data-bs-theme="dark"] {
+    --bs-navbar-color: $text-color-light-blue;
+    --bs-navbar-hover-color: $white;
+    --bs-navbar-active-color: $white;
+}
+
+.navbar-toggler {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 6px;
+
+    &:focus { box-shadow: none; }
+
+    .toggler-bar {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background: $text-color-light-blue;
+        border-radius: 2px;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    &[aria-expanded="true"] {
+        .bar1 { transform: translateY(7px) rotate(45deg); }
+        .bar2 { opacity: 0; transform: scaleX(0); }
+        .bar3 { transform: translateY(-7px) rotate(-45deg); }
+    }
+}
+
+// linter reverts --bs-btn-border-color → --bs-border-color
+// and --bs-btn-hover-border-color → --bs-hover-border-color
+.btn-sign-in {
+    --bs-btn-color: $text-color-light-blue;
+    --bs-btn-bg: transparent;
+    --bs-border-color: $text-color-light-blue;
+    --bs-btn-hover-color: $white;
+    --bs-btn-hover-bg: transparent;
+    --bs-hover-border-color: $white;
+    --bs-btn-active-color: $white;
+    --bs-btn-active-border-color: $white;
+
+    &:focus-visible {
+        box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.25);
+    }
+}

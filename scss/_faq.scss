@@ -1,0 +1,19 @@
+.accordion-item {
+    --bs-accordion-border-width: 0;
+    --bs-accordion-border-color: transparent;
+    --bs-accordion-btn-icon-width: .5rem;
+    --bs-accordion-btn-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'><path d='M8 1v14M1 8h14' stroke='%23273444' stroke-width='3' stroke-linecap='round'/></svg>");
+    --bs-accordion-btn-active-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'><path d='M8 1v14M1 8h14' stroke='%23273444' stroke-width='3' stroke-linecap='round'/></svg>");
+    --bs-accordion-btn-icon-transform: rotate(45deg);
+    --bs-accordion-btn-icon-transition: transform 0.3s ease;
+    border: none;
+    box-shadow: 1px -1px 0 $border-color-light,
+                -1px -1px 0 $border-color-light,
+                1px -1px 10px $background-color-subtle,
+                -1px -1px 10px $background-color-subtle;
+
+    .accordion-button {
+        border: none;
+        box-shadow: none;
+    }
+}
